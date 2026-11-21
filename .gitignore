@@ -17,6 +17,15 @@ desktop.ini
 *.sublime-project
 *.sublime-workspace
 .freebuff/
+.freebuff
+
+# ML Pipeline (local training & datasets)
+ml_pipeline/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
 
 # Environment Variables
 .env
